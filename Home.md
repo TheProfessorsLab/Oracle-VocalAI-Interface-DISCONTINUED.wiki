@@ -4,9 +4,10 @@
 Oracle is an open source JARVIS (Just A Rather Very Intelligent System) program with built-in customization. Here on GitHub is all the files and code needed to run and customize Oracle to your needs/wants. Oracle is in Pre-Alpha right now and is NOT a stable build/ isn't coded yet. Oracle development started in early November 2017 and is still ongoing.  
 
 ## Things to do: (- indicates task finished)
--* find programming language
+* -find programming language
 * find how to use google speech to text in that language
 * find how to use google text to speech in that language
+* add speech interface into code
 * find how to use files in programming language
 * add importing commands & responses into code
 * add support for interfacing with peripherals & USB devices
@@ -17,7 +18,8 @@ Oracle is an open source JARVIS (Just A Rather Very Intelligent System) program 
 * add neural-network so program learns what I sound like/ understands me as time goes on
 * add sub-routine so program can edit its own source code/ learn more commands
 * add google search compatibility so program can search google for answers
-* add WolframAlpha compatibility so program can search WolframAlpha for answers
+* add Wolfram-alpha compatibility so program can search Wolfram-alpha for answers
+* add Simple-CV to code so Oracle has facial and object recognition & tie into neural net
 * add code so interface runs in several sub-routines (listening, speaking, interfacing w/ outside devices, syncing amongst devices)
 * add support for digital certificates  
 
