@@ -1,4 +1,5 @@
 # Welcome to the Oracle-VocalAI-Interface wiki!  
+# DISCONTINUED!!!
 
 ## About
 Oracle is an open source JARVIS (Just A Rather Very Intelligent System) program with built-in customization. Here on GitHub is all the files and code needed to run and customize Oracle to your needs/wants. Oracle is in Pre-Alpha right now and is NOT a stable build/ isn't coded yet. Oracle development started in early November 2017 and is still ongoing.  
